@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: white;
+            color: black;
+            transition: 0.3s;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .dark-mode{
+            background-color: black;
+            color: aliceblue;
+        }
+        #toggle-mode{
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 2rem;
+        }
+        #moon-icon{
+            display: none;
+        }
+
+    </style>
+
+</head>
+<body>
+    <button id="toggle-mode">
+        <span id="sun-icon">🌙</span>
+        <span id="moon-icon">🌕</span>
+    </button>
+    <script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous"></script>
+
+
+  <script>
+    $(document).ready(function(){
+        $('#toggle-mode').click(function(){
+            $('body').toggleClass('dark-mode');
+            $('#sun-icon').toggle();
+            $('#moon-icon').toggle();
+
+
+        });
+    });
+  </script>
+</body>
+</html>

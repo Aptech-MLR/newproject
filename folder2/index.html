@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        
+        }
+        
+        .card{
+            width: 300px;
+            border: 1px solid black;
+            border-radius: 30px;
+            margin: 20px 30px;
+
+        }
+        .card img{
+            width: 100%;
+            border-radius: 20px 20px 0 0;
+        }
+        .carddetails{
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .carddetails h2 , .carddetails p{
+            padding: 10px;
+            font-size: 20px;
+            
+        }
+        .btn{
+            padding: 10px;
+            background-color: cadetblue;
+            color: antiquewhite;
+            border-radius: 20px;
+        }
+        .button a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="assets/card23.jpg" alt="">
+        <div class="carddetails">
+            <h2>item name</h2>
+            <p>decription</p>
+            <p class="price">Rs.500</p>
+            <div class="button">
+                <button class="btn"><a href="carddetail.html">click me</a> </button>
+            </div>
+          
+        </div>
+         
+    </div>
+</body>
+</html>
